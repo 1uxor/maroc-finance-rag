@@ -1,3 +1,190 @@
 # Sources des rapports annuels — Bourse de Casablanca
-# Ce fichier sera rempli en Phase 1 avec les URLs réelles.
-documents: []
+# Chaque entrée : société, ticker, année, type, url directe du PDF, page source, date d'accès.
+# Priorité : AMMC (dépôt réglementaire), puis site officiel de la société.
+
+documents:
+  # ── Attijariwafa Bank (ATW) ──────────────────────────────────────────
+  - company: Attijariwafa Bank
+    ticker: ATW
+    year: 2023
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/AWB_RFA_2023.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/attijariwafa-bank-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: Attijariwafa Bank
+    ticker: ATW
+    year: 2022
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/AWB_RFA_2022_0.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/attijariwafa-bank-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: Attijariwafa Bank
+    ticker: ATW
+    year: 2021
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/AWB_RFA_2021_def.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/attijariwafa-bank-rfa-2021
+    access_date: "2026-11-25"
+
+  # ── Maroc Telecom (IAM) ─────────────────────────────────────────────
+  - company: Maroc Telecom
+    ticker: IAM
+    year: 2023
+    type: document_enregistrement_universel
+    url: https://www.ammc.ma/sites/default/files/Maroc_Telecom_Document_enregistrement_universel_2023.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/maroc-telecom-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: Maroc Telecom
+    ticker: IAM
+    year: 2022
+    type: document_enregistrement_universel
+    url: https://www.ammc.ma/sites/default/files/Maroc_Telecom_document_enregistrement_universel_2022.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/maroc-telecom-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: Maroc Telecom
+    ticker: IAM
+    year: 2021
+    type: document_enregistrement_universel
+    url: https://www.ammc.ma/sites/default/files/Maroc_Telecom_Document_Enregistrement_universel_2021.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/maroc-telecom-rfa-2021
+    access_date: "2026-11-25"
+
+  # ── LafargeHolcim Maroc (LHM) ───────────────────────────────────────
+  - company: LafargeHolcim Maroc
+    ticker: LHM
+    year: 2023
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/LafargeHolcim_RFA_2023.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/lafargeholcim-maroc-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: LafargeHolcim Maroc
+    ticker: LHM
+    year: 2022
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/lafargeholcim_Maroc_RFA_2022.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/lafargeholcim-maroc-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: LafargeHolcim Maroc
+    ticker: LHM
+    year: 2021
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/LafargeHolcim_RFA_2021.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/lafargeholcim-maroc-rfa-2021
+    access_date: "2026-11-25"
+
+  # ── Cosumar (CSR) ───────────────────────────────────────────────────
+  - company: Cosumar
+    ticker: CSR
+    year: 2023
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/Cosumar_RFA_2023.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/cosumar-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: Cosumar
+    ticker: CSR
+    year: 2022
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/Cosumar_RFA_2022.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/cosumar-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: Cosumar
+    ticker: CSR
+    year: 2021
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/Cosumar_RFA_2021.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/cosumar-rfa-2021
+    access_date: "2026-11-25"
+
+  # ── Label'Vie (LBV) ─────────────────────────────────────────────────
+  - company: "Label'Vie"
+    ticker: LBV
+    year: 2023
+    type: document_de_reference
+    url: https://www.ammc.ma/sites/default/files/DR_LabelVie_021_2024_0.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/labelvie-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: "Label'Vie"
+    ticker: LBV
+    year: 2022
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/LBV-Rapport-Financier-Annuel-2022.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/labelvie-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: "Label'Vie"
+    ticker: LBV
+    year: 2021
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/Rapport-Financier-Annuel-Label-Vie-2021_1.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/label-vie-rfa-2021
+    access_date: "2026-11-25"
+
+  # ── Banque Centrale Populaire (BCP) ─────────────────────────────────
+  - company: Banque Centrale Populaire
+    ticker: BCP
+    year: 2023
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/BCP_RFA_2023_1.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/bcp-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: Banque Centrale Populaire
+    ticker: BCP
+    year: 2022
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/BCP%20RFA%202022.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/bcp-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: Banque Centrale Populaire
+    ticker: BCP
+    year: 2021
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/BCP_RFA_2021.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/bcp-rfa-2021
+    access_date: "2026-11-25"
+
+  # ── Managem (MNG) ───────────────────────────────────────────────────
+  - company: Managem
+    ticker: MNG
+    year: 2023
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/Managem_RFA_2023.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/managem-rfa-2023
+    access_date: "2026-11-25"
+
+  - company: Managem
+    ticker: MNG
+    year: 2022
+    type: rapport_financier_annuel
+    url: https://www.ammc.ma/sites/default/files/Managem_RFA_2022.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/managem-rfa-2022
+    access_date: "2026-11-25"
+
+  - company: Managem
+    ticker: MNG
+    year: 2021
+    type: rapport_financier_annuel
+    url: https://v8.ammc.ma/sites/default/files/Managem_RFA_2021.pdf
+    source_page: https://www.ammc.ma/fr/espace-emetteurs/etats-financiers/managem-rfa-2021
+    access_date: "2026-11-25"
+
+# URLs de secours (site officiel de la société) — utilisées si l'AMMC échoue
+fallbacks:
+  ATW_2023: https://www.attijariwafabank.com/sites/default/files/widgets/files/Rapport%20Financier%202023.pdf
+  ATW_2022: https://www.attijariwafabank.com/sites/default/files/widgets/files/AWB_Rapport-financier-2022.pdf
+  ATW_2021: https://www.attijariwafabank.com/sites/default/files/widgets/files/Rapport%20Financier%202021.pdf
+  IAM_2023: https://www.iam.ma/documents/66341/779637/Maroc_Telecom_Document_denregistrement_universel_2023.pdf/da2cf9c5-6195-f62c-f791-391e0e7785eb?t=1726486003056
+  LBV_2022: https://labelvie.ma/wp-content/uploads/2023/04/Rapport-Financier-Annuel-2022-lbv.pdf
+  MNG_2023: https://www.managemgroup.com/sites/default/files/2024-04/MANAGEM%20RFA%202023%2030-04-2024%2021H45.pdf
+  MNG_2022: https://www.managemgroup.com/sites/default/files/2023-04/Managem%20RFA%202022%2028%20Avr_compressed_compressed%20(1)_0.pdf
+  CSR_2021: https://www.cosumar.co.ma/wp-content/uploads/2024/09/RAPPORT-FINANCIER-ANNUEL-2021-30-04-2022.pdf
