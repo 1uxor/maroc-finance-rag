@@ -20,8 +20,9 @@ env/
 # Environment
 .env
 
-# Data (PDFs are downloaded, not committed)
+# Data (PDFs and chunks are generated, not committed)
 data/raw/
+data/chunks.jsonl
 
 # Eval results (regenerated)
 eval/results/*.json
