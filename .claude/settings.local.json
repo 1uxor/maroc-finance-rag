@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(touch:*)",
+      "Bash(cd:*)",
+      "Bash(tail:*)",
+      "Bash(python:*)",
+      "Bash(export:*)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv sync --extra dev 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run python scripts/generate_fixtures.py 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run pytest -v 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ 2>&1)",
+      "WebSearch",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run python scripts/download_data.py 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run python -c \"\nfrom pathlib import Path\nimport fitz\nfor f in sorted\\(Path\\('data/raw'\\).glob\\('*.pdf'\\)\\):\n    doc = fitz.open\\(str\\(f\\)\\)\n    text_len = sum\\(len\\(p.get_text\\(\\)\\) for p in doc\\)\n    print\\(f'{f.name}: {doc.page_count} pages, {text_len:,} chars of text'\\)\n    doc.close\\(\\)\n\" 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run python -c \"\nimport pymupdf\nfrom pathlib import Path\ntotal_pages = 0\nfor f in sorted\\(Path\\('data/raw'\\).glob\\('*.pdf'\\)\\):\n    doc = pymupdf.open\\(str\\(f\\)\\)\n    pages = doc.page_count\n    total_pages += pages\n    text_len = sum\\(len\\(p.get_text\\(\\)\\) for p in doc\\)\n    doc.close\\(\\)\n    status = 'OK' if pages > 0 and text_len > 100 else 'INVALID'\n    print\\(f'{status}  {f.name}: {pages} pages, {text_len:,} chars'\\)\nprint\\(f'\\\\nTotal: {total_pages} pages across {len\\(list\\(Path\\(\\\\\"data/raw\\\\\"\\).glob\\(\\\\\"*.pdf\\\\\"\\)\\)\\)} PDFs'\\)\n\" 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ scripts/ && uv run pytest -v 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ scripts/ && uv run ruff format --check src/ tests/ scripts/ && uv run pytest -v 2>&1)",
+      "Bash(cd \"/c/my things/rag project\" && git add data/sources.yaml data/MISSING.md scripts/download_data.py && git status 2>&1)",
+      "Bash(python3:*)",
+      "Bash(cd \"C:/my things/rag project\" && .venv/Scripts/python.exe << 'EOF'\nimport sys\ntry:\n    import fitz\n    print\\(f\"PyMuPDF version: {fitz.version}\"\\)\n    \n    # Try to open one of the fixture PDFs\n    pdf_path = \"tests/fixtures/ATW_2023_rapport_annuel.pdf\"\n    doc = fitz.open\\(pdf_path\\)\n    print\\(f\"PDF pages: {len\\(doc\\)}\"\\)\n    \n    # Extract text from first page\n    page = doc[0]\n    text = page.get_text\\(\\)\n    print\\(f\"First page text length: {len\\(text\\)} chars\"\\)\n    print\\(\"First 200 chars:\"\\)\n    print\\(text[:200]\\)\n    \n    doc.close\\(\\)\nexcept Exception as e:\n    print\\(f\"Error: {e}\"\\)\n    import traceback\n    traceback.print_exc\\(\\)\nEOF)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run python -m bvc_rag.ingest.run 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run pytest tests/test_ingest.py tests/test_index.py tests/test_config.py tests/test_fixtures.py -v 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run python -m bvc_rag.ingest.run --source data/raw --output data/chunks.jsonl 2>&1)",
+      "Bash(cd \"/c/my things/rag project\" && git add .gitignore src/bvc_rag/ingest/parser.py src/bvc_rag/ingest/chunker.py src/bvc_rag/ingest/run.py src/bvc_rag/index/embedder.py src/bvc_rag/index/qdrant.py src/bvc_rag/index/run.py tests/test_ingest.py tests/test_index.py && git status 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ && uv run pytest -v 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ && uv run pytest tests/test_retrieve.py tests/test_generate.py -v 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run pytest tests/test_retrieve.py::TestBM25::test_bm25_from_jsonl -v 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ app/ 2>&1)",
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ app/ && uv run pytest -v 2>&1)"
+    ]
+  }
+}
