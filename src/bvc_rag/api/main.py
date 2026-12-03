@@ -10,9 +10,10 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from bvc_rag.config import get_settings
-from bvc_rag.generate.rag import RAGResponse, ask
+from bvc_rag.generate.router import RouterResponse, route
 from bvc_rag.index.qdrant import get_client
 from bvc_rag.retrieve.bm25 import BM25Index
+from bvc_rag.sql.schema import get_connection, init_db
 
 # Module-level state populated at startup
 _state: dict = {}
@@ -32,6 +33,11 @@ async def lifespan(app: FastAPI):
         _state["bm25"] = BM25Index.from_jsonl(chunks_path)
     else:
         _state["bm25"] = None
+
+    # SQLite for structured financial data
+    sql_conn = get_connection()
+    init_db(sql_conn)
+    _state["sql_conn"] = sql_conn
 
     yield
     _state.clear()
@@ -69,6 +75,8 @@ class AskResponse(BaseModel):
     sources: list[SourceInfo]
     query: str
     latency_ms: float
+    intent: str = ""
+    sql_query: str | None = None
 
 
 class HealthResponse(BaseModel):
@@ -103,7 +111,7 @@ async def health():
 
 @app.post("/ask", response_model=AskResponse)
 async def ask_endpoint(req: AskRequest):
-    """Answer a question using the RAG pipeline."""
+    """Answer a question using the query router (RAG, SQL, or both)."""
     client = _state.get("qdrant")
     if not client:
         raise HTTPException(status_code=503, detail="Qdrant client not initialized")
@@ -112,14 +120,17 @@ async def ask_endpoint(req: AskRequest):
 
     start = time.perf_counter()
     try:
-        result: RAGResponse = ask(
-            query=req.question,
-            client=client,
-            collection_name=_state["collection"],
-            bm25_index=bm25,
-            top_k_retrieve=req.top_k_retrieve,
-            top_k_rerank=req.top_k_rerank,
-            use_reranker=req.use_reranker,
+        result: RouterResponse = route(
+            question=req.question,
+            rag_kwargs={
+                "client": client,
+                "collection_name": _state["collection"],
+                "bm25_index": bm25,
+                "top_k_retrieve": req.top_k_retrieve,
+                "top_k_rerank": req.top_k_rerank,
+                "use_reranker": req.use_reranker,
+            },
+            sql_conn=_state.get("sql_conn"),
         )
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e)) from e
@@ -142,4 +153,6 @@ async def ask_endpoint(req: AskRequest):
         sources=sources,
         query=result.query,
         latency_ms=round(elapsed_ms, 1),
+        intent=result.intent,
+        sql_query=result.sql_query,
     )

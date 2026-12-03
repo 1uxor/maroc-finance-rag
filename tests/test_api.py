@@ -70,12 +70,12 @@ class TestAskEndpoint:
         resp = client.post("/ask", json={})
         assert resp.status_code == 422
 
-    @patch("bvc_rag.api.main.ask")
-    def test_ask_success(self, mock_ask, client):
+    @patch("bvc_rag.api.main.route")
+    def test_ask_success(self, mock_route, client):
         """Successful ask should return structured response."""
-        from bvc_rag.generate.rag import RAGResponse
+        from bvc_rag.generate.router import RouterResponse
 
-        mock_ask.return_value = RAGResponse(
+        mock_route.return_value = RouterResponse(
             answer="Le PNB est de 30 milliards MAD [ATW_2023, p.5]",
             sources=[
                 {
@@ -87,6 +87,7 @@ class TestAskEndpoint:
                 }
             ],
             query="Quel est le PNB ?",
+            intent="qualitative",
         )
 
         resp = client.post("/ask", json={"question": "Quel est le PNB ?"})
@@ -97,6 +98,7 @@ class TestAskEndpoint:
         assert data["sources"][0]["ticker"] == "ATW"
         assert data["latency_ms"] >= 0
         assert data["query"] == "Quel est le PNB ?"
+        assert data["intent"] == "qualitative"
 
     def test_ask_no_qdrant_returns_503(self):
         """Ask without Qdrant should return 503."""
@@ -107,13 +109,13 @@ class TestAskEndpoint:
             assert resp.status_code == 503
         _state.clear()
 
-    @patch("bvc_rag.api.main.ask")
-    def test_ask_with_custom_params(self, mock_ask, client):
+    @patch("bvc_rag.api.main.route")
+    def test_ask_with_custom_params(self, mock_route, client):
         """Custom retrieval parameters should be accepted."""
-        from bvc_rag.generate.rag import RAGResponse
+        from bvc_rag.generate.router import RouterResponse
 
-        mock_ask.return_value = RAGResponse(
-            answer="Reponse", sources=[], query="test",
+        mock_route.return_value = RouterResponse(
+            answer="Reponse", sources=[], query="test", intent="qualitative",
         )
 
         resp = client.post(
@@ -127,9 +129,10 @@ class TestAskEndpoint:
             },
         )
         assert resp.status_code == 200
-        # Verify ask was called with correct params
-        call_kwargs = mock_ask.call_args[1]
-        assert call_kwargs["top_k_retrieve"] == 10
-        assert call_kwargs["top_k_rerank"] == 3
-        assert call_kwargs["use_reranker"] is False
-        assert call_kwargs["bm25_index"] is None
+        # Verify route was called with correct rag_kwargs
+        call_kwargs = mock_route.call_args[1]
+        rag_kwargs = call_kwargs["rag_kwargs"]
+        assert rag_kwargs["top_k_retrieve"] == 10
+        assert rag_kwargs["top_k_rerank"] == 3
+        assert rag_kwargs["use_reranker"] is False
+        assert rag_kwargs["bm25_index"] is None

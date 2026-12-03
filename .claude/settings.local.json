@@ -27,7 +27,9 @@
       "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ && uv run pytest tests/test_retrieve.py tests/test_generate.py -v 2>&1)",
       "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run pytest tests/test_retrieve.py::TestBM25::test_bm25_from_jsonl -v 2>&1)",
       "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ app/ 2>&1)",
-      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ app/ && uv run pytest -v 2>&1)"
+      "Bash(export PATH=\"/c/Users/hp/AppData/Roaming/Python/Python312/Scripts:$PATH\" && cd \"/c/my things/rag project\" && uv run ruff check src/ tests/ app/ && uv run pytest -v 2>&1)",
+      "Bash(find C:\\\\my things\\\\rag project\\\\src\\\\bvc_rag:*)",
+      "Bash(head:*)"
     ]
   }
 }

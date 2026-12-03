@@ -1,0 +1,133 @@
+ticker,company_name,year,metric,value,unit
+ATW,Attijariwafa Bank,2021,pnb,25798,MMAD
+ATW,Attijariwafa Bank,2021,resultat_net,5390,MMAD
+ATW,Attijariwafa Bank,2021,total_bilan,593000,MMAD
+ATW,Attijariwafa Bank,2021,capitaux_propres,55600,MMAD
+ATW,Attijariwafa Bank,2021,ratio_solvabilite,13.5,%
+ATW,Attijariwafa Bank,2021,cout_risque,1.2,%
+ATW,Attijariwafa Bank,2021,effectif,20148,nombre
+ATW,Attijariwafa Bank,2022,pnb,28500,MMAD
+ATW,Attijariwafa Bank,2022,resultat_net,7200,MMAD
+ATW,Attijariwafa Bank,2022,total_bilan,650000,MMAD
+ATW,Attijariwafa Bank,2022,capitaux_propres,60200,MMAD
+ATW,Attijariwafa Bank,2022,ratio_solvabilite,13.8,%
+ATW,Attijariwafa Bank,2022,cout_risque,1.0,%
+ATW,Attijariwafa Bank,2022,effectif,20500,nombre
+ATW,Attijariwafa Bank,2023,pnb,30200,MMAD
+ATW,Attijariwafa Bank,2023,resultat_net,8100,MMAD
+ATW,Attijariwafa Bank,2023,total_bilan,720000,MMAD
+ATW,Attijariwafa Bank,2023,capitaux_propres,65800,MMAD
+ATW,Attijariwafa Bank,2023,ratio_solvabilite,14.1,%
+ATW,Attijariwafa Bank,2023,cout_risque,0.9,%
+ATW,Attijariwafa Bank,2023,effectif,21000,nombre
+BCP,Banque Centrale Populaire,2021,pnb,19200,MMAD
+BCP,Banque Centrale Populaire,2021,resultat_net,3100,MMAD
+BCP,Banque Centrale Populaire,2021,total_bilan,380000,MMAD
+BCP,Banque Centrale Populaire,2021,capitaux_propres,38500,MMAD
+BCP,Banque Centrale Populaire,2021,ratio_solvabilite,12.8,%
+BCP,Banque Centrale Populaire,2021,effectif,13200,nombre
+BCP,Banque Centrale Populaire,2022,pnb,21000,MMAD
+BCP,Banque Centrale Populaire,2022,resultat_net,3800,MMAD
+BCP,Banque Centrale Populaire,2022,total_bilan,410000,MMAD
+BCP,Banque Centrale Populaire,2022,capitaux_propres,41200,MMAD
+BCP,Banque Centrale Populaire,2022,ratio_solvabilite,13.1,%
+BCP,Banque Centrale Populaire,2022,effectif,13500,nombre
+BCP,Banque Centrale Populaire,2023,pnb,22800,MMAD
+BCP,Banque Centrale Populaire,2023,resultat_net,4200,MMAD
+BCP,Banque Centrale Populaire,2023,total_bilan,445000,MMAD
+BCP,Banque Centrale Populaire,2023,capitaux_propres,44000,MMAD
+BCP,Banque Centrale Populaire,2023,ratio_solvabilite,13.4,%
+BCP,Banque Centrale Populaire,2023,effectif,13800,nombre
+IAM,Maroc Telecom,2021,chiffre_affaires,35800,MMAD
+IAM,Maroc Telecom,2021,ebitda,18100,MMAD
+IAM,Maroc Telecom,2021,resultat_net,5900,MMAD
+IAM,Maroc Telecom,2021,resultat_exploitation,11200,MMAD
+IAM,Maroc Telecom,2021,capitaux_propres,22000,MMAD
+IAM,Maroc Telecom,2021,effectif,11500,nombre
+IAM,Maroc Telecom,2021,dividende_par_action,4.88,MAD
+IAM,Maroc Telecom,2022,chiffre_affaires,36300,MMAD
+IAM,Maroc Telecom,2022,ebitda,18000,MMAD
+IAM,Maroc Telecom,2022,resultat_net,5700,MMAD
+IAM,Maroc Telecom,2022,resultat_exploitation,10800,MMAD
+IAM,Maroc Telecom,2022,capitaux_propres,21500,MMAD
+IAM,Maroc Telecom,2022,effectif,11800,nombre
+IAM,Maroc Telecom,2022,dividende_par_action,4.70,MAD
+IAM,Maroc Telecom,2023,chiffre_affaires,36800,MMAD
+IAM,Maroc Telecom,2023,ebitda,18400,MMAD
+IAM,Maroc Telecom,2023,resultat_net,5800,MMAD
+IAM,Maroc Telecom,2023,resultat_exploitation,11000,MMAD
+IAM,Maroc Telecom,2023,capitaux_propres,22500,MMAD
+IAM,Maroc Telecom,2023,effectif,12000,nombre
+IAM,Maroc Telecom,2023,dividende_par_action,4.80,MAD
+LHM,LafargeHolcim Maroc,2021,chiffre_affaires,7200,MMAD
+LHM,LafargeHolcim Maroc,2021,ebitda,2900,MMAD
+LHM,LafargeHolcim Maroc,2021,resultat_net,1500,MMAD
+LHM,LafargeHolcim Maroc,2021,resultat_exploitation,2100,MMAD
+LHM,LafargeHolcim Maroc,2021,capitaux_propres,8500,MMAD
+LHM,LafargeHolcim Maroc,2021,effectif,2800,nombre
+LHM,LafargeHolcim Maroc,2022,chiffre_affaires,8100,MMAD
+LHM,LafargeHolcim Maroc,2022,ebitda,3200,MMAD
+LHM,LafargeHolcim Maroc,2022,resultat_net,1700,MMAD
+LHM,LafargeHolcim Maroc,2022,resultat_exploitation,2400,MMAD
+LHM,LafargeHolcim Maroc,2022,capitaux_propres,9200,MMAD
+LHM,LafargeHolcim Maroc,2022,effectif,2850,nombre
+LHM,LafargeHolcim Maroc,2023,chiffre_affaires,8500,MMAD
+LHM,LafargeHolcim Maroc,2023,ebitda,3400,MMAD
+LHM,LafargeHolcim Maroc,2023,resultat_net,1900,MMAD
+LHM,LafargeHolcim Maroc,2023,resultat_exploitation,2600,MMAD
+LHM,LafargeHolcim Maroc,2023,capitaux_propres,9800,MMAD
+LHM,LafargeHolcim Maroc,2023,effectif,2900,nombre
+CSR,Cosumar,2021,chiffre_affaires,8700,MMAD
+CSR,Cosumar,2021,ebitda,2100,MMAD
+CSR,Cosumar,2021,resultat_net,1100,MMAD
+CSR,Cosumar,2021,resultat_exploitation,1500,MMAD
+CSR,Cosumar,2021,capitaux_propres,6800,MMAD
+CSR,Cosumar,2021,effectif,3200,nombre
+CSR,Cosumar,2022,chiffre_affaires,11200,MMAD
+CSR,Cosumar,2022,ebitda,2400,MMAD
+CSR,Cosumar,2022,resultat_net,1200,MMAD
+CSR,Cosumar,2022,resultat_exploitation,1700,MMAD
+CSR,Cosumar,2022,capitaux_propres,7200,MMAD
+CSR,Cosumar,2022,effectif,3300,nombre
+CSR,Cosumar,2023,chiffre_affaires,10500,MMAD
+CSR,Cosumar,2023,ebitda,2300,MMAD
+CSR,Cosumar,2023,resultat_net,1250,MMAD
+CSR,Cosumar,2023,resultat_exploitation,1650,MMAD
+CSR,Cosumar,2023,capitaux_propres,7500,MMAD
+CSR,Cosumar,2023,effectif,3350,nombre
+LBV,Label Vie,2021,chiffre_affaires,11500,MMAD
+LBV,Label Vie,2021,ebitda,950,MMAD
+LBV,Label Vie,2021,resultat_net,350,MMAD
+LBV,Label Vie,2021,resultat_exploitation,580,MMAD
+LBV,Label Vie,2021,capitaux_propres,2800,MMAD
+LBV,Label Vie,2021,effectif,6500,nombre
+LBV,Label Vie,2022,chiffre_affaires,12800,MMAD
+LBV,Label Vie,2022,ebitda,1050,MMAD
+LBV,Label Vie,2022,resultat_net,400,MMAD
+LBV,Label Vie,2022,resultat_exploitation,650,MMAD
+LBV,Label Vie,2022,capitaux_propres,3100,MMAD
+LBV,Label Vie,2022,effectif,7000,nombre
+LBV,Label Vie,2023,chiffre_affaires,13500,MMAD
+LBV,Label Vie,2023,ebitda,1100,MMAD
+LBV,Label Vie,2023,resultat_net,420,MMAD
+LBV,Label Vie,2023,resultat_exploitation,700,MMAD
+LBV,Label Vie,2023,capitaux_propres,3300,MMAD
+LBV,Label Vie,2023,effectif,7500,nombre
+MNG,Managem,2021,chiffre_affaires,6300,MMAD
+MNG,Managem,2021,ebitda,2200,MMAD
+MNG,Managem,2021,resultat_net,780,MMAD
+MNG,Managem,2021,resultat_exploitation,1400,MMAD
+MNG,Managem,2021,capitaux_propres,5500,MMAD
+MNG,Managem,2021,effectif,6700,nombre
+MNG,Managem,2022,chiffre_affaires,9200,MMAD
+MNG,Managem,2022,ebitda,3500,MMAD
+MNG,Managem,2022,resultat_net,1500,MMAD
+MNG,Managem,2022,resultat_exploitation,2300,MMAD
+MNG,Managem,2022,capitaux_propres,6800,MMAD
+MNG,Managem,2022,effectif,7100,nombre
+MNG,Managem,2023,chiffre_affaires,8800,MMAD
+MNG,Managem,2023,ebitda,3100,MMAD
+MNG,Managem,2023,resultat_net,1200,MMAD
+MNG,Managem,2023,resultat_exploitation,2000,MMAD
+MNG,Managem,2023,capitaux_propres,7200,MMAD
+MNG,Managem,2023,effectif,7300,nombre

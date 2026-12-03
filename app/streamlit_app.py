@@ -92,9 +92,24 @@ def _ask(question: str, top_k: int, use_reranker: bool, use_bm25: bool):
             st.error(f"Erreur : {e}")
             return
 
+    # Display intent
+    intent_labels = {
+        "qualitative": "Qualitative (RAG)",
+        "numerical": "Numerique (SQL)",
+        "mixed": "Mixte (RAG + SQL)",
+    }
+    intent = data.get("intent", "")
+    if intent:
+        st.caption(f"Type de question : **{intent_labels.get(intent, intent)}**")
+
     # Display answer
     st.markdown("### Reponse")
     st.markdown(data["answer"])
+
+    # Display SQL query if present
+    if data.get("sql_query"):
+        with st.expander("Requete SQL generee"):
+            st.code(data["sql_query"], language="sql")
 
     # Display sources
     if data.get("sources"):
